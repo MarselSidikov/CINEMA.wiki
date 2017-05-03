@@ -14,3 +14,9 @@
 Сергей - User
 
 Гузель - CinemaService
+
+1) cd Desktop
+2) git clone мой_репозиторий
+3) IntelliJ IDEA Ultimate 
+4) Open
+5) pom.xml
