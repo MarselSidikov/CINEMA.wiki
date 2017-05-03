@@ -13,7 +13,7 @@
 
 Сергей - User
 
-Гузель - CinemaService
+Гузель - CinemaService, Место
 
 1) cd Desktop
 2) git clone мой_репозиторий
