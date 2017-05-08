@@ -67,3 +67,17 @@ CREATE TABLE student (
 * WHERE - условие выборки. Например: `SELECT (height) FROM student WHERE name= 'Guzel';`
 * INSERT - добавить запись в таблицу. Можно указать только те столбцы, которые хотим добавить. Например: `INSERT INTO student(age, name, height) 
 VALUES (23, 'Marsel', 185);`
+
+## Внешние ключи
+
+* Ключ, ссылающийся на другую таблицу (обычно на первичный ключ другой таблицы). Например:
+`CREATE TABLE auto (
+  id SERIAL PRIMARY KEY,
+  model VARCHAR(20),
+  number VARCHAR(20),
+  owner_id INTEGER REFERENCES student(id)
+);`
+
+* Таким образом, значение owner_id ссылается на id студента, при этом происходят все необходимые проверки.
+
+* Сложный запрос, вывести все машины Карима: `SELECT (model) FROM auto WHERE owner_id = (SELECT (id) FROM student WHERE name = 'Karim');`
