@@ -53,3 +53,13 @@ CREATE TABLE student (
 * INTEGER - целое число
 
 * VARCHAR(20) - строка длины 20.
+
+## SQL-запросы
+
+* Получение данных из таблиц
+
+* SELECT - выбрать данные. Если указать SELECT *  - значит нужно показать все стоблцы, но можно указать, какие конкретно столбцы мы хотим, например:
+`SELECT (name, age) FROM student;`
+
+* Сортировку можно выполнить с помощью ORDER BY, например:
+`SELECT (name, age) FROM student ORDER BY height;`
