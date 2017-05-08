@@ -63,3 +63,7 @@ CREATE TABLE student (
 
 * Сортировку можно выполнить с помощью ORDER BY, например:
 `SELECT (name, age) FROM student ORDER BY height;`
+* Можно указать в конце DESC, чтобы упорядочивание было в оратную сторону.
+* WHERE - условие выборки. Например: `SELECT (height) FROM student WHERE name= 'Guzel';`
+* INSERT - добавить запись в таблицу. Можно указать только те столбцы, которые хотим добавить. Например: `INSERT INTO student(age, name, height) 
+VALUES (23, 'Marsel', 185);`
